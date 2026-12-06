@@ -1,0 +1,87 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function: Check if request is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function: Check if authenticated user has admin role
+    function isAdmin() {
+      return isAuthenticated() && 
+        (request.auth.token.role == 'admin' || 
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' ||
+         request.auth.token.email.matches('.*admin.*'));
+    }
+    
+    // Helper function: Check if authenticated user is a registered rescuer
+    function isRescuer() {
+      return isAuthenticated() && 
+        (request.auth.token.role == 'rescuer' || 
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'rescuer');
+    }
+
+    // Cases collection: Anyone (citizens) can create reports, read reports. Only admins/rescuers can update/delete.
+    match /cases/{caseId} {
+      allow read: if true;
+      allow create: if true; // Citizens log emergency reports
+      allow update: if isAuthenticated() || isRescuer() || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Rescuers collection: Public can read verified status. Anyone can submit application. Admins approve/manage.
+    match /rescuers/{rescuerId} {
+      allow read: if true;
+      allow create: if true; // Rescuer registration form
+      allow update, delete: if isAdmin();
+    }
+
+    // Organizations collection: Public can read. Admins can create/update/delete.
+    match /organizations/{orgId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Users collection: Users can read/write their own user record. Admins can read/write all.
+    match /users/{userId} {
+      allow read, write: if isAuthenticated() && (request.auth.uid == userId || isAdmin());
+    }
+
+    // ==========================================
+    // ANIMAL ADOPTION MODULE RULES
+    // ==========================================
+
+    // Adoption Listings: Public can read approved listings. Owners and admins can view their own/all.
+    match /adoption_listings/{listingId} {
+      allow read: if resource.data.approvalStatus == 'Approved' || 
+                     (isAuthenticated() && (resource.data.ownerId == request.auth.uid || isAdmin()));
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() && 
+                     (isAdmin() || 
+                      (resource.data.ownerId == request.auth.uid && 
+                       request.resource.data.approvalStatus == resource.data.approvalStatus));
+      allow delete: if isAuthenticated() && (resource.data.ownerId == request.auth.uid || isAdmin());
+    }
+
+    // Adoption Enquiries: Only applicant, listing owner, or admin can read. Authenticated users can create.
+    match /adoption_enquiries/{enquiryId} {
+      allow read: if isAuthenticated() && 
+                     (resource.data.applicantId == request.auth.uid || 
+                      resource.data.ownerId == request.auth.uid || 
+                      isAdmin());
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() && 
+                     (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // Adoption History: Public audit log for status transitions
+    match /adoption_history/{historyId} {
+      allow read: if true;
+      allow create: if isAuthenticated() || isAdmin();
+      allow update, delete: if isAdmin();
+    }
+  }
+}

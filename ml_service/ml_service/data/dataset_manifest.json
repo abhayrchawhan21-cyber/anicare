@@ -1,0 +1,962 @@
+[
+  {
+    "id": "sample_001",
+    "animal_group_id": "animal_subject_2",
+    "image_path": "ml_service\\data\\images\\sample_animal_001.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_002",
+    "animal_group_id": "animal_subject_3",
+    "image_path": "ml_service\\data\\images\\sample_animal_002.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_003",
+    "animal_group_id": "animal_subject_4",
+    "image_path": "ml_service\\data\\images\\sample_animal_003.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_004",
+    "animal_group_id": "animal_subject_5",
+    "image_path": "ml_service\\data\\images\\sample_animal_004.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_005",
+    "animal_group_id": "animal_subject_6",
+    "image_path": "ml_service\\data\\images\\sample_animal_005.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_006",
+    "animal_group_id": "animal_subject_7",
+    "image_path": "ml_service\\data\\images\\sample_animal_006.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_007",
+    "animal_group_id": "animal_subject_8",
+    "image_path": "ml_service\\data\\images\\sample_animal_007.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_008",
+    "animal_group_id": "animal_subject_9",
+    "image_path": "ml_service\\data\\images\\sample_animal_008.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_009",
+    "animal_group_id": "animal_subject_10",
+    "image_path": "ml_service\\data\\images\\sample_animal_009.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_010",
+    "animal_group_id": "animal_subject_11",
+    "image_path": "ml_service\\data\\images\\sample_animal_010.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_011",
+    "animal_group_id": "animal_subject_12",
+    "image_path": "ml_service\\data\\images\\sample_animal_011.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_012",
+    "animal_group_id": "animal_subject_13",
+    "image_path": "ml_service\\data\\images\\sample_animal_012.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_013",
+    "animal_group_id": "animal_subject_14",
+    "image_path": "ml_service\\data\\images\\sample_animal_013.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_014",
+    "animal_group_id": "animal_subject_15",
+    "image_path": "ml_service\\data\\images\\sample_animal_014.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_015",
+    "animal_group_id": "animal_subject_1",
+    "image_path": "ml_service\\data\\images\\sample_animal_015.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_016",
+    "animal_group_id": "animal_subject_2",
+    "image_path": "ml_service\\data\\images\\sample_animal_016.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_017",
+    "animal_group_id": "animal_subject_3",
+    "image_path": "ml_service\\data\\images\\sample_animal_017.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_018",
+    "animal_group_id": "animal_subject_4",
+    "image_path": "ml_service\\data\\images\\sample_animal_018.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_019",
+    "animal_group_id": "animal_subject_5",
+    "image_path": "ml_service\\data\\images\\sample_animal_019.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_020",
+    "animal_group_id": "animal_subject_6",
+    "image_path": "ml_service\\data\\images\\sample_animal_020.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_021",
+    "animal_group_id": "animal_subject_7",
+    "image_path": "ml_service\\data\\images\\sample_animal_021.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_022",
+    "animal_group_id": "animal_subject_8",
+    "image_path": "ml_service\\data\\images\\sample_animal_022.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_023",
+    "animal_group_id": "animal_subject_9",
+    "image_path": "ml_service\\data\\images\\sample_animal_023.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_024",
+    "animal_group_id": "animal_subject_10",
+    "image_path": "ml_service\\data\\images\\sample_animal_024.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_025",
+    "animal_group_id": "animal_subject_11",
+    "image_path": "ml_service\\data\\images\\sample_animal_025.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_026",
+    "animal_group_id": "animal_subject_12",
+    "image_path": "ml_service\\data\\images\\sample_animal_026.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_027",
+    "animal_group_id": "animal_subject_13",
+    "image_path": "ml_service\\data\\images\\sample_animal_027.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_028",
+    "animal_group_id": "animal_subject_14",
+    "image_path": "ml_service\\data\\images\\sample_animal_028.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_029",
+    "animal_group_id": "animal_subject_15",
+    "image_path": "ml_service\\data\\images\\sample_animal_029.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_030",
+    "animal_group_id": "animal_subject_1",
+    "image_path": "ml_service\\data\\images\\sample_animal_030.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_031",
+    "animal_group_id": "animal_subject_2",
+    "image_path": "ml_service\\data\\images\\sample_animal_031.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_032",
+    "animal_group_id": "animal_subject_3",
+    "image_path": "ml_service\\data\\images\\sample_animal_032.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_033",
+    "animal_group_id": "animal_subject_4",
+    "image_path": "ml_service\\data\\images\\sample_animal_033.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_034",
+    "animal_group_id": "animal_subject_5",
+    "image_path": "ml_service\\data\\images\\sample_animal_034.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_035",
+    "animal_group_id": "animal_subject_6",
+    "image_path": "ml_service\\data\\images\\sample_animal_035.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_036",
+    "animal_group_id": "animal_subject_7",
+    "image_path": "ml_service\\data\\images\\sample_animal_036.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_037",
+    "animal_group_id": "animal_subject_8",
+    "image_path": "ml_service\\data\\images\\sample_animal_037.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_038",
+    "animal_group_id": "animal_subject_9",
+    "image_path": "ml_service\\data\\images\\sample_animal_038.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_039",
+    "animal_group_id": "animal_subject_10",
+    "image_path": "ml_service\\data\\images\\sample_animal_039.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_040",
+    "animal_group_id": "animal_subject_11",
+    "image_path": "ml_service\\data\\images\\sample_animal_040.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_041",
+    "animal_group_id": "animal_subject_12",
+    "image_path": "ml_service\\data\\images\\sample_animal_041.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_042",
+    "animal_group_id": "animal_subject_13",
+    "image_path": "ml_service\\data\\images\\sample_animal_042.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_043",
+    "animal_group_id": "animal_subject_14",
+    "image_path": "ml_service\\data\\images\\sample_animal_043.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_044",
+    "animal_group_id": "animal_subject_15",
+    "image_path": "ml_service\\data\\images\\sample_animal_044.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_045",
+    "animal_group_id": "animal_subject_1",
+    "image_path": "ml_service\\data\\images\\sample_animal_045.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_046",
+    "animal_group_id": "animal_subject_2",
+    "image_path": "ml_service\\data\\images\\sample_animal_046.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_047",
+    "animal_group_id": "animal_subject_3",
+    "image_path": "ml_service\\data\\images\\sample_animal_047.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_048",
+    "animal_group_id": "animal_subject_4",
+    "image_path": "ml_service\\data\\images\\sample_animal_048.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_049",
+    "animal_group_id": "animal_subject_5",
+    "image_path": "ml_service\\data\\images\\sample_animal_049.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_050",
+    "animal_group_id": "animal_subject_6",
+    "image_path": "ml_service\\data\\images\\sample_animal_050.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_051",
+    "animal_group_id": "animal_subject_7",
+    "image_path": "ml_service\\data\\images\\sample_animal_051.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_052",
+    "animal_group_id": "animal_subject_8",
+    "image_path": "ml_service\\data\\images\\sample_animal_052.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_053",
+    "animal_group_id": "animal_subject_9",
+    "image_path": "ml_service\\data\\images\\sample_animal_053.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_054",
+    "animal_group_id": "animal_subject_10",
+    "image_path": "ml_service\\data\\images\\sample_animal_054.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_055",
+    "animal_group_id": "animal_subject_11",
+    "image_path": "ml_service\\data\\images\\sample_animal_055.jpg",
+    "species_idx": 1,
+    "species_name": "Cat",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_056",
+    "animal_group_id": "animal_subject_12",
+    "image_path": "ml_service\\data\\images\\sample_animal_056.jpg",
+    "species_idx": 2,
+    "species_name": "Bird",
+    "injury_multi_hot": [
+      0,
+      1.0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_057",
+    "animal_group_id": "animal_subject_13",
+    "image_path": "ml_service\\data\\images\\sample_animal_057.jpg",
+    "species_idx": 3,
+    "species_name": "Cattle",
+    "injury_multi_hot": [
+      0,
+      0,
+      1.0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  },
+  {
+    "id": "sample_058",
+    "animal_group_id": "animal_subject_14",
+    "image_path": "ml_service\\data\\images\\sample_animal_058.jpg",
+    "species_idx": 4,
+    "species_name": "Wildlife",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      1.0,
+      0
+    ],
+    "urgency_idx": 1,
+    "urgency_name": "Medium"
+  },
+  {
+    "id": "sample_059",
+    "animal_group_id": "animal_subject_15",
+    "image_path": "ml_service\\data\\images\\sample_animal_059.jpg",
+    "species_idx": 5,
+    "species_name": "Other",
+    "injury_multi_hot": [
+      0,
+      0,
+      0,
+      0,
+      1.0
+    ],
+    "urgency_idx": 2,
+    "urgency_name": "High"
+  },
+  {
+    "id": "sample_060",
+    "animal_group_id": "animal_subject_1",
+    "image_path": "ml_service\\data\\images\\sample_animal_060.jpg",
+    "species_idx": 0,
+    "species_name": "Dog",
+    "injury_multi_hot": [
+      1.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "urgency_idx": 0,
+    "urgency_name": "Low"
+  }
+]
